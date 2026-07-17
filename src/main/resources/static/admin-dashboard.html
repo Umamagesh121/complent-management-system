@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Dashboard - Complaint Management System</title>
+
+    <link rel="stylesheet" href="css/dashboard.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Sidebar -->
+
+        <aside class="sidebar">
+
+            <h2>CMS Admin</h2>
+
+            <ul>
+
+                <li><a href="admin-dashboard.html">Dashboard</a></li>
+                <li><a href="#users">Users</a></li>
+                <li><a href="#complaints">Complaints</a></li>
+                <li><a href="#reports">Reports</a></li>
+                <li><a href="#" onclick="logoutUser()">Logout</a></li>
+
+            </ul>
+
+        </aside>
+
+        <!-- Main Content -->
+
+        <main class="main-content">
+
+            <header class="header">
+
+                <h2>Admin Dashboard</h2>
+
+                <span id="adminName">Welcome Admin</span>
+
+            </header>
+
+            <!-- Statistics -->
+
+            <section class="cards">
+
+                <div class="card">
+                    <h3>Total Users</h3>
+                    <h1 id="totalUsers">0</h1>
+                </div>
+
+                <div class="card">
+                    <h3>Total Complaints</h3>
+                    <h1 id="totalComplaints">0</h1>
+                </div>
+
+                <div class="card">
+                    <h3>Open Complaints</h3>
+                    <h1 id="openComplaints">0</h1>
+                </div>
+
+                <div class="card">
+                    <h3>Resolved Complaints</h3>
+                    <h1 id="resolvedComplaints">0</h1>
+                </div>
+
+            </section>
+
+            <!-- User Table -->
+
+            <section id="users" class="table-section">
+
+                <h2>Users</h2>
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Department</th>
+                            <th>Role</th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="usersTable">
+
+                    </tbody>
+
+                </table>
+
+            </section>
+
+            <!-- Complaint Table -->
+
+            <section id="complaints" class="table-section">
+
+                <h2>Complaints</h2>
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>ID</th>
+                            <th>Title</th>
+                            <th>Status</th>
+                            <th>Priority</th>
+                            <th>Assigned To</th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="adminComplaintsTable">
+
+                    </tbody>
+
+                </table>
+
+            </section>
+
+            <!-- Reports -->
+
+            <section id="reports" class="table-section">
+
+                <h2>Reports</h2>
+
+                <div id="reportContainer">
+
+                    <p>Department Report</p>
+
+                    <p>Category Report</p>
+
+                    <p>Status Report</p>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="js/api.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/admin.js"></script>
+
+</body>
+
+</html>

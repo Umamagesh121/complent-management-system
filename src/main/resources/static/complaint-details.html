@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Complaint Details</title>
+
+    <link rel="stylesheet" href="css/dashboard.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Sidebar -->
+
+        <aside class="sidebar">
+
+            <h2>CMS</h2>
+
+            <ul>
+
+                <li><a href="dashboard.html">Dashboard</a></li>
+
+                <li><a href="complaints.html">Complaints</a></li>
+
+                <li><a href="profile.html">Profile</a></li>
+
+                <li><a href="#" onclick="logoutUser()">Logout</a></li>
+
+            </ul>
+
+        </aside>
+
+        <!-- Main Content -->
+
+        <main class="main-content">
+
+            <header class="header">
+
+                <h2>Complaint Details</h2>
+
+                <button onclick="window.location.href='complaints.html'">
+
+                    ← Back
+
+                </button>
+
+            </header>
+
+            <!-- Complaint Information -->
+
+            <section class="table-section">
+
+                <h3 id="complaintTitle">Complaint Title</h3>
+
+                <p>
+
+                    <strong>Description :</strong>
+
+                    <span id="complaintDescription"></span>
+
+                </p>
+
+                <br>
+
+                <p>
+
+                    <strong>Status :</strong>
+
+                    <span id="complaintStatus"></span>
+
+                </p>
+
+                <br>
+
+                <p>
+
+                    <strong>Priority :</strong>
+
+                    <span id="complaintPriority"></span>
+
+                </p>
+
+                <br>
+
+                <p>
+
+                    <strong>Category :</strong>
+
+                    <span id="complaintCategory"></span>
+
+                </p>
+
+            </section>
+
+            <!-- Comments -->
+
+            <section class="table-section">
+
+                <h3>Comments</h3>
+
+                <ul id="commentsList">
+
+                </ul>
+
+            </section>
+
+            <!-- Add Comment -->
+
+            <section class="table-section">
+
+                <h3>Add Comment</h3>
+
+                <form id="commentForm">
+
+                    <textarea id="commentText" rows="4" placeholder="Write your comment..." required></textarea>
+
+                    <br><br>
+
+                    <button type="submit">
+
+                        Add Comment
+
+                    </button>
+
+                </form>
+
+            </section>
+
+            <!-- Attachments -->
+
+            <section class="table-section">
+
+                <h3>Attachments</h3>
+
+                <ul id="attachmentList">
+
+                </ul>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="js/api.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/complaint.js"></script>
+
+</body>
+
+</html>

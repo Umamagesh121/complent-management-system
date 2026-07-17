@@ -1,0 +1,2 @@
+CREATE DATABASE IF NOT EXISTS cms_db;
+USE cms_db;
